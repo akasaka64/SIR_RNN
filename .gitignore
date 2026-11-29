@@ -1,0 +1,29 @@
+# Python virtual environments & caches
+.venv/
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.coverage
+
+# Frontend dependencies & build artifacts
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local runtime state & environment
+workspace/
+.env
+.env.*
+
+# Model checkpoints & weights
+*.pt
+*.pth
+*.onnx
+
+# OS files
+.DS_Store
